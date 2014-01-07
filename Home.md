@@ -1,6 +1,6 @@
 Welcome!
 
-* README
+* [README](https://github.com/tagbangers/wallride#wallride)
 * Downloading WallRide artifacts
 * Building a distribution with dependencies
 * Contributor guidelines
