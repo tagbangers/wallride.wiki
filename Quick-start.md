@@ -29,7 +29,7 @@ Running WallRide
 
 ### Step1: Configure WallRide's context in Tomcat
 
-    <Context path="/wallride" docBase="path/to/wallride.war" debug="0" useHttpOnly="true">
+    <Context path="/wallride" useHttpOnly="true">
       <env-entry>
         <env-entry-name>JDBC_CONNECTION_STRING</env-entry-name>
         <env-entry-value>[YOUR MySQL CONNECTION URI]</env-entry-value>
