@@ -20,16 +20,14 @@ war file is generated in the `target` folder.
 ---------------------------------------
 
 Running WallRide 
-================
+----------------
 
-Prerequisites
--------------
+### Prerequisites
 * Java7 or better
 * Tomcat7 or better
 * MySQL5 or better
 
-Step1: Configure WallRide's context in Tomcat
----------------------------------------------
+### Step1: Configure WallRide's context in Tomcat
 
     <Context path="/wallride" docBase="path/to/wallride.war" debug="0" useHttpOnly="true">
       <env-entry>
@@ -66,20 +64,17 @@ Step1: Configure WallRide's context in Tomcat
 
 These details can also be configured in conf/Catalina/localhost/wallride.xml
 
-Step2: Fix memory and environment settings in Tomcat
-----------------------------------------------------
+### Step2: Fix memory and environment settings in Tomcat
 
 Edit Tomcat's bin/setenv.sh file (or create this file if it does not exist) and add the following to this file:
 
     export CATALINA_OPTS="$CATALINA_OPTS -Dspring.profiles.active=product -Xms128m -Xmx512m -XX:MaxPermSize=256m"
 
-Step3: Deploying the war file
------------------------------
+### Step3: Deploying the war file
 
 Place the war file under the webapp, Start Tomcat.
 
-Step4: Run the setup wizard
----------------------------
+### Step4: Run the setup wizard
 
 Point your browser to
 http://localhost:8080/wallride/_admin/setup
