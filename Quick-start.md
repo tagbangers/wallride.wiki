@@ -76,5 +76,5 @@ Place the war file under the webapp, Start Tomcat.
 
 ### Step4: Run the setup wizard
 
-Point your browser to
+Point your browser to  
 http://localhost:8080/wallride/_admin/setup
