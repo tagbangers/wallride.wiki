@@ -1,20 +1,17 @@
 Building WallRide
-=================
+-----------------
 
-Prerequisites
--------------
+### Prerequisites
 * git
 * Java7 or better
 * maven
 
-Step1: Check out the sources
-----------------------------
+### Step1: Check out the sources
 
     git clone git://github.com/tagbangers/wallride.git
     cd wallride
 
-Step2: Build
-------------
+### Step2: Build
 
     mvn package
 
