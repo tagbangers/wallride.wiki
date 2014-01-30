@@ -79,7 +79,7 @@ Edit Tomcat's bin/setenv.sh file (or create this file if it does not exist) and 
 Step3: Deploying the war file
 -----------------------------
 
-Place the webapp under the war file, Start Tomcat.
+Place the war file under the webapp, Start Tomcat.
 
 Step4: Run the setup wizard
 ---------------------------
