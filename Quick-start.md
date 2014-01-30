@@ -62,7 +62,7 @@ Running WallRide
       </env-entry>
     </Context>
 
-AWS User specified by AWS_ACCESS_KEY_ID is required to have access to the S3 bucket specified in JGROUPS_S3_BUCKET and the buket to store media files.  
+AWS User specified by `AWS_ACCESS_KEY_ID` is required to have access to the S3 bucket specified in `JGROUPS_S3_BUCKET` and the S3 buket to store media files.  
 You can configure the save path to the media file by setup screen of WallRide.
 
 These details can also be configured in conf/Catalina/localhost/wallride.xml
