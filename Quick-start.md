@@ -85,4 +85,4 @@ Step4: Run the setup wizard
 ---------------------------
 
 Point your browser to
-http://localhost:8080/wallride
+http://localhost:8080/wallride/_admin/setup
