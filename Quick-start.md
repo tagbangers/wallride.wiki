@@ -40,6 +40,8 @@ Running WallRide
       <Parameter name="SYSTEM.SECURITY_ADMIN_FORCE_SSL" value="[true or false]" />
     </Context>
 
+`JDBC_CONNECTION_STRING` must URL encoding by `UTF-8`
+
 AWS User specified by `AWS_ACCESS_KEY_ID` is required to have access to the S3 bucket specified in `JGROUPS_S3_BUCKET` and the S3 buket to store media files.  
 You can configure the save path to the media file by setup screen of WallRide.
 
