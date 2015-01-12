@@ -11,9 +11,16 @@ Building WallRide
     git clone git://github.com/tagbangers/wallride.git
     cd wallride
 
-### Step2: Build
+### Step2: Edit config file
 
-    mvn package
+    mkdir [WALLRIDE_HOME]
+    mkdir [WALLRIDE_HOME]/config
+    cd config
+    Copy and edit application.properties
+
+### Step3: Build
+
+    mvn spring-boot:run -P jar -Drun.jvmArguments=-Dwallride.home=[WALLRIDE_HOME]
 
 war file is generated in the `target` folder.
 
