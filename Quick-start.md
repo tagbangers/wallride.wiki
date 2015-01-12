@@ -25,13 +25,11 @@ Required properties are:
 *     spring.mail.host
 *     spring.mail.port
 
-### Step3: Run
+### Step3: Run the setup wizard
 
     mvn spring-boot:run -P jar -Drun.jvmArguments=-Dwallride.home=file:<WALLRIDE_HOME>
 
 Please don't forget to write **file:** before the argument of wallride.home.
-
-### Step4: Run the setup wizard
 
 Point your browser to  
 http://localhost:8080/wallride/_admin/setup
