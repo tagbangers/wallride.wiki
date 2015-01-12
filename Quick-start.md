@@ -17,7 +17,8 @@ Running WallRide
     mkdir <WALLRIDE_HOME>/config
     cp src/main/resources/application.properties <WALLRIDE_HOME>/config
 
-Edit <WALLRIDE_HOME>/config/application.properties. Required properties are:
+Edit \<WALLRIDE_HOME\>/config/application.properties. 
+Required properties are:
 *     spring.datasource.url
 *     spring.datasource.username
 *     spring.datasource.password
