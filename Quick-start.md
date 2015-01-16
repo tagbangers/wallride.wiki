@@ -34,4 +34,4 @@ Required properties are:
 Please don't forget to write **file:** before the argument of wallride.home.
 
 Point your browser to  
-http://localhost:8080/wallride/_admin/setup
+http://localhost:8080/_admin/setup
