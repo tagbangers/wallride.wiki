@@ -5,6 +5,7 @@ Running WallRide
 * git
 * Java7 or better
 * maven
+* mysql
 
 ### Step1: Check out the sources
 
