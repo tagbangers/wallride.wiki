@@ -3,7 +3,7 @@ Running WallRide
 
 ### Prerequisites
 * git
-* Java7 or better
+* Java8 or better
 * maven
 * mysql
 * imagemagick
