@@ -6,7 +6,6 @@ Running WallRide
 * Java8 or better
 * maven
 * mysql
-* imagemagick
 
 ### Step1: Check out the sources
 
