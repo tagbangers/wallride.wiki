@@ -28,6 +28,7 @@ Required properties are:
 
 ### Step3: Run the setup wizard
 
+    cd wallride-bootstrap
     mvn spring-boot:run -P jar -Drun.jvmArguments=-Dwallride.home=file:<WALLRIDE_HOME>/
 
 Please don't forget to write **file:** before the argument of wallride.home.
